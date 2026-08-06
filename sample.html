@@ -30,13 +30,17 @@
 
 <ul class="nav-links">
 
-<li><a href="#">Home</a></li>
-<li><a href="#">Education</a></li>
-<li><a href="#">Skills</a></li>
-<li><a href="#">Projects</a></li>
-<li><a href="#">Experience</a></li>
-<li><a href="#">Certificates</a></li>
-<li><a href="#">Contact</a></li>
+<ul class="nav-links">
+
+    <li><a href="#home">Home</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#contact">Contact</a></li>
+
+</ul>
 
 </ul>
 
@@ -51,7 +55,7 @@ Download Resume
 </nav>
 
 </header>
-<section class="hero">
+<section class="hero" id="home">
 
     <div class="hero-left">
 
@@ -82,11 +86,9 @@ Download Resume
 
         <div class="hero-btn">
 
-            <a href="#" class="btn-primary">
-
-                View My Work
-
-            </a>
+            <a href="#projects" class="btn-primary">
+    View My Work
+</a>
 
             <a href="#" class="btn-secondary">
 
@@ -96,31 +98,33 @@ Download Resume
 
         </div>
 
-        <div class="social-icons">
+       
+
+    <div class="hero-social">
 
     <!-- LinkedIn -->
-    <a href="https://www.linkedin.com/in/your-linkedin" target="_blank">
+    <a href="https://www.linkedin.com/in/shalinisankar23/" target="_blank" title="LinkedIn">
         <i class="fab fa-linkedin-in"></i>
     </a>
 
     <!-- GitHub -->
-    <a href="https://github.com/your-github" target="_blank">
+    <a href="https://github.com/Shalini238" target="_blank" title="GitHub">
         <i class="fab fa-github"></i>
     </a>
 
     <!-- Email -->
-    <a href="mailto:yourmail@gmail.com">
+    <a href="mailto:shalinisasi2006@gmail.com" title="Email">
         <i class="fas fa-envelope"></i>
     </a>
 
     <!-- Phone -->
-    <a href="tel:+919876543210">
-        <i class="fas fa-phone"></i>
+    <a href="tel:+919345149696" title="Phone">
+        <i class="fas fa-phone-alt"></i>
     </a>
 
     <!-- LeetCode -->
-    <a href="https://leetcode.com/u/YOUR_USERNAME/" target="_blank">
-        <img src="https://cdn.simpleicons.org/leetcode/ffffff" alt="LeetCode" class="leetcode-icon">
+    <a href="https://leetcode.com/u/s_h_a_l_u_52/" target="_blank" title="LeetCode">
+        <i class="fas fa-code"></i>
     </a>
 
 </div>
@@ -139,10 +143,6 @@ Download Resume
 <!-- =========================
         EDUCATION
 ========================= -->
-
-<!--==========================
-        EDUCATION
-===========================-->
 
 <section class="education" id="education">
 
@@ -273,22 +273,19 @@ Download Resume
     <section class="skills" id="skills">
 
         <!-- Heading -->
+<div class="section-title">
 
-        <div class="section-title">
+    <span class="subtitle">MY SKILLS</span>
 
-            <span>MY SKILLS</span>
+    <h2>Technical <span>Skills</span></h2>
 
-            <h2>
-                Technical <span>Skills</span>
-            </h2>
+    <p>
+        Technologies and tools I use to build intelligent and impactful solutions.
+    </p>
 
-            <p>
-                Technologies and tools I use to build intelligent and impactful solutions.
-            </p>
+    <div class="line"></div>
 
-            <div class="line"></div>
-
-        </div>
+</div>
 
 
         <!-- Slider -->
@@ -454,7 +451,13 @@ Download Resume
     
 
     
-    <div class="project-container">
+    <section class="projects" id="projects">
+        <div class="section-title">
+        <h2>My Projects</h2>
+        <p>Here are some of the projects I have developed.</p>
+    </div>
+
+<div class="project-container">
 
     <!-- Project 1 -->
     <div class="project-card featured">
@@ -499,16 +502,16 @@ Download Resume
 
             <span class="featured-badge">⭐ Featured Project</span>
 
-            <h3>Real-Time Object Detection System</h3>
+            <h3>Smart House Planning & House Price Prediction System</h3>
 
            
 
             <div class="tech-stack">
                 <span>Python</span>
-                <span>OpenCV</span>
-                <span>MobileNet SSD</span>
-                <span>DeepLearning</span>
-                <span>Pandas</span>
+                <span>Streamlit</span>
+                <span>Scikit-learn</span>
+                <span>Pandas, NumPy</span>
+                <span>Plotly, Matplotlib</span>
             </div>
 
             <a href="#" class="github-btn">
@@ -590,15 +593,16 @@ Download Resume
 
         <div class="project-content">
 
-            <h3>House Price Prediction</h3>
+            <h3>AI Startup Success Predictor & Business Intelligence System</h3>
 
             
 
             <div class="tech-stack">
                 <span>Python</span>
-                <span>ML</span>
-                <span>Scikit-learn</span>
-                <span>AI</span>
+                <span>React.js</span>
+                <span>FastAPI </span>
+                <span>Random Forest (Scikit-learn)</span>
+                <span>Plotly</span>
             </div>
 
             <a href="#" class="github-btn">
@@ -642,11 +646,12 @@ Download Resume
     </div>
 
 </div>
+</section>
 <!--==============================
         CERTIFICATES
 ===============================-->
 
-<section class="certificates" id="certificates">
+<section class="certificates" id="experience">
 
     <div class="section-title">
         <span>EXPERIENCE</span>
@@ -869,21 +874,15 @@ Download Resume
 <section class="contact" id="contact">
 
     <div class="section-title">
-
         <span>CONTACT</span>
-
         <h2>Let's <span>Connect</span></h2>
-
         <p>Have a project or opportunity? Feel free to reach out.</p>
-
         <div class="line"></div>
-
     </div>
 
     <div class="contact-container">
 
-        <!-- Left -->
-
+        <!-- Left Side -->
         <div class="contact-info">
 
             <h3>Get In Touch</h3>
@@ -895,7 +894,7 @@ Download Resume
 
             <div class="contact-box">
                 <i class="fa-solid fa-envelope"></i>
-                <span>shalinisasi@gmail.com</span>
+                <span>shalinisasi2006@gmail.com</span>
             </div>
 
             <div class="contact-box">
@@ -908,20 +907,33 @@ Download Resume
                 <span>Salem, Tamil Nadu</span>
             </div>
 
-            <div class="social-icons">
+            <div class="contact-social">
 
-                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.linkedin.com/in/shalinisankar23/" target="_blank" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
 
-                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="https://github.com/Shalini238" target="_blank" title="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
 
-                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                <a href="mailto:shalinisasi2006@gmail.com" title="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+
+                <a href="tel:+919345149696" title="Phone">
+                    <i class="fa-solid fa-phone"></i>
+                </a>
+
+                <a href="https://leetcode.com/u/s_h_a_l_u_52/" target="_blank" title="LeetCode">
+                    <i class="fa-solid fa-code"></i>
+                </a>
 
             </div>
 
         </div>
 
-        <!-- Right -->
-
+        <!-- Right Side -->
         <form class="contact-form">
 
             <input type="text" placeholder="Your Name" required>
@@ -942,20 +954,12 @@ Download Resume
 
 </section>
 
-    
-
-       
-
+<!-- JavaScript -->
+<script src="script.js"></script>
 
 
-    <!-- JavaScript -->
-    <script src="script.js"></script>
-   
 
-</div>
 
-</body>
 
-</html>
 </body>
 </html>
